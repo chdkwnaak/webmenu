@@ -18,7 +18,28 @@
 .journal-tabs{margin-bottom:8px}.journal-tabs button[aria-selected=true]{background:var(--surface);color:var(--accent);font-weight:650;box-shadow:0 1px 4px #0001}.journal-tabs button{min-width:0;min-height:44px}.journal-details{padding:16px 0;border-bottom:1px solid var(--line)}.journal-details summary{font-weight:650;cursor:pointer;min-height:32px}.journal-details .field{margin:0}.journal-more{width:100%;margin-top:16px}.review-section{padding:20px 0;border-top:1px solid var(--line)}.review-section h3{margin-bottom:14px}.mood-bar-row{display:grid;grid-template-columns:54px minmax(0,1fr) 64px;gap:10px;align-items:center;margin:12px 0;font-size:.85rem}.mood-bar-track{height:10px;background:var(--soft);border-radius:3px;overflow:hidden}.mood-bar-fill{height:100%;background:var(--accent)}.mood-bar-fill[data-mood=great]{background:#35916b}.mood-bar-fill[data-mood=good]{background:#3e829b}.mood-bar-fill[data-mood=calm]{background:#7b8c63}.mood-bar-fill[data-mood=tired]{background:#b5863b}.mood-bar-fill[data-mood=sad]{background:#b36e85}.mood-bar-fill[data-mood=unset]{background:var(--muted)}.reader-body{white-space:pre-wrap;line-height:1.95;margin-top:18px}.reader-photo{width:100%;max-height:420px;object-fit:contain;margin-top:18px}.template-preview{white-space:pre-wrap;font-size:.86rem;color:var(--muted);margin:12px 0;line-height:1.8}
 :root{--saturday:#245fbd}
 :root[data-theme=dark]{--saturday:#91bcff}
-.weekdays span:last-child,.day.sat:not(.holiday):not(.selected) .num{color:var(--saturday)}
+.weekdays span:last-child,.day.sat:not(.holiday) .num{color:var(--saturday)}
+.day.selected.sun .num,.day.selected.holiday .num{color:var(--danger)}
+.day.selected.sat .num,.day.selected.sun .num,.day.selected.holiday .num{background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--accent);font-weight:750}
+.sheet-overlay .sheet{min-width:0;max-width:min(720px,100%);overflow:hidden}
+.sheet-overlay .sheet-body{min-width:0;width:100%;overflow-x:hidden;overflow-y:auto}
+.sheet-overlay .sheet-head,.sheet-overlay .sheet-footer,.sheet-overlay .sheet-handle{flex-shrink:0}
+.sheet-overlay .sheet-head>:not(button){min-width:0;overflow-wrap:anywhere}
+.sheet-overlay .icon-btn{flex-shrink:0}
+.sheet-overlay .stack>*{flex-shrink:0;min-width:0;max-width:100%}
+.sheet-overlay .sheet-body .row,.sheet-overlay .sheet-footer{flex-wrap:wrap}
+.sheet-overlay .row>*{min-width:0;max-width:100%}
+.sheet-overlay .btn{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.sheet-overlay .sheet-footer .btn{flex:1 1 120px}
+.sheet-overlay .sheet-body img{max-width:100%}
+.sheet-overlay .sheet-head{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+.sheet-overlay .sheet-footer{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.sheet-overlay .two-col,.sheet-overlay .field,.sheet-overlay fieldset{min-width:0;min-inline-size:0;max-width:100%}
+.sheet-overlay .field>label{display:block;flex-shrink:0}
+.sheet-overlay .input{min-width:0;min-inline-size:0;max-width:100%;flex-shrink:0}
+.sheet-overlay input[type=date],.sheet-overlay input[type=time],.sheet-overlay input[type=month]{display:block;width:100%;height:50px;min-height:50px;line-height:normal;-webkit-appearance:none;appearance:none}
+.sheet-overlay input::-webkit-date-and-time-value{min-width:0;min-height:1.5em;text-align:left}
+@media(max-width:599px){.sheet-overlay .two-col{grid-template-columns:minmax(0,1fr);row-gap:0}.sheet-overlay .sheet-body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}}
 </style>
 </head>
 <body>
