@@ -22,11 +22,11 @@
 .day.selected.sun .num,.day.selected.holiday .num{color:var(--danger)}
 .day.selected.sat .num,.day.selected.sun .num,.day.selected.holiday .num{background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--accent);font-weight:750}
 .sheet-overlay .sheet{min-width:0;max-width:min(720px,100%);overflow:hidden}
-.sheet-overlay .sheet-body{min-width:0;width:100%;overflow-x:hidden;overflow-y:auto}
+.sheet-overlay .sheet-body{flex:1 1 0%;min-height:0;min-width:0;width:100%;overflow-x:hidden;overflow-y:auto;touch-action:pan-y}
 .sheet-overlay .sheet-head,.sheet-overlay .sheet-footer,.sheet-overlay .sheet-handle{flex-shrink:0}
 .sheet-overlay .sheet-head>:not(button){min-width:0;overflow-wrap:anywhere}
 .sheet-overlay .icon-btn{flex-shrink:0}
-.sheet-overlay .stack>*{flex-shrink:0;min-width:0;max-width:100%}
+.sheet-overlay .stack>:not(.sheet-body){flex-shrink:0;min-width:0;max-width:100%}
 .sheet-overlay .sheet-body .row,.sheet-overlay .sheet-footer{flex-wrap:wrap}
 .sheet-overlay .row>*{min-width:0;max-width:100%}
 .sheet-overlay .btn{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
